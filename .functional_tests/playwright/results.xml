@@ -1,0 +1,786 @@
+<testsuites id="" name="" tests="17" failures="0" skipped="0" errors="17" time="12.562362">
+<testsuite name="functional.spec.ts" timestamp="2026-07-01T10:47:24.447Z" hostname="" tests="17" failures="0" skipped="0" time="3.68" errors="17">
+<testcase name="UI route /admin/doctor loads" classname="functional.spec.ts" time="0.228">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-doctor-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:5:5 › UI route /admin/doctor loads ────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+       6 |   const response = await page.goto(`${baseUrl}/admin/doctor`);
+       7 |   if (response.status() >= 400) {
+    >  8 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+       9 |   }
+      10 |   expect(response.status()).toBeLessThan(400);
+      11 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:8:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-doctor-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-doctor-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-doctor-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/edit_doctor loads" classname="functional.spec.ts" time="0.212">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-edit-doctor-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:16:5 › UI route /admin/edit_doctor loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      17 |   const response = await page.goto(`${baseUrl}/admin/edit_doctor`);
+      18 |   if (response.status() >= 400) {
+    > 19 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      20 |   }
+      21 |   expect(response.status()).toBeLessThan(400);
+      22 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:19:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-edit-doctor-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-edit-doctor-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-edit-doctor-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/index loads" classname="functional.spec.ts" time="0.213">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-index-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:27:5 › UI route /admin/index loads ────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      28 |   const response = await page.goto(`${baseUrl}/admin/index`);
+      29 |   if (response.status() >= 400) {
+    > 30 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      31 |   }
+      32 |   expect(response.status()).toBeLessThan(400);
+      33 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:30:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-index-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-index-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-index-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/patient loads" classname="functional.spec.ts" time="0.212">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-patient-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:38:5 › UI route /admin/patient loads ──────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      39 |   const response = await page.goto(`${baseUrl}/admin/patient`);
+      40 |   if (response.status() >= 400) {
+    > 41 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      42 |   }
+      43 |   expect(response.status()).toBeLessThan(400);
+      44 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:41:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-patient-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-patient-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-patient-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin/view_doctor loads" classname="functional.spec.ts" time="0.22">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-view-doctor-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:49:5 › UI route /admin/view_doctor loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      50 |   const response = await page.goto(`${baseUrl}/admin/view_doctor`);
+      51 |   if (response.status() >= 400) {
+    > 52 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      53 |   }
+      54 |   expect(response.status()).toBeLessThan(400);
+      55 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:52:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-view-doctor-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-view-doctor-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-view-doctor-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /admin_login loads" classname="functional.spec.ts" time="0.206">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-admin-login-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:60:5 › UI route /admin_login loads ────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      61 |   const response = await page.goto(`${baseUrl}/admin_login`);
+      62 |   if (response.status() >= 400) {
+    > 63 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      64 |   }
+      65 |   expect(response.status()).toBeLessThan(400);
+      66 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:63:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-admin-login-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-admin-login-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-admin-login-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /change_password loads" classname="functional.spec.ts" time="0.206">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-change-password-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:71:5 › UI route /change_password loads ────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      72 |   const response = await page.goto(`${baseUrl}/change_password`);
+      73 |   if (response.status() >= 400) {
+    > 74 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      75 |   }
+      76 |   expect(response.status()).toBeLessThan(400);
+      77 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:74:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-change-password-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-change-password-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-change-password-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/comment loads" classname="functional.spec.ts" time="0.198">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-comment-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:82:5 › UI route /doctor/comment loads ─────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      83 |   const response = await page.goto(`${baseUrl}/doctor/comment`);
+      84 |   if (response.status() >= 400) {
+    > 85 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      86 |   }
+      87 |   expect(response.status()).toBeLessThan(400);
+      88 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:85:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-comment-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-comment-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-comment-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/edit_profile loads" classname="functional.spec.ts" time="0.213">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-edit-profile-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:93:5 › UI route /doctor/edit_profile loads ────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      94 |   const response = await page.goto(`${baseUrl}/doctor/edit_profile`);
+      95 |   if (response.status() >= 400) {
+    > 96 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+         |                                   ^
+      97 |   }
+      98 |   expect(response.status()).toBeLessThan(400);
+      99 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:96:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-edit-profile-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-edit-profile-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-edit-profile-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/index loads" classname="functional.spec.ts" time="0.222">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-index-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:104:5 › UI route /doctor/index loads ──────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      105 |   const response = await page.goto(`${baseUrl}/doctor/index`);
+      106 |   if (response.status() >= 400) {
+    > 107 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      108 |   }
+      109 |   expect(response.status()).toBeLessThan(400);
+      110 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:107:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-index-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-index-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-index-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor/patient loads" classname="functional.spec.ts" time="0.209">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-patient-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:115:5 › UI route /doctor/patient loads ────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      116 |   const response = await page.goto(`${baseUrl}/doctor/patient`);
+      117 |   if (response.status() >= 400) {
+    > 118 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      119 |   }
+      120 |   expect(response.status()).toBeLessThan(400);
+      121 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:118:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-patient-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-patient-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-patient-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /doctor_login loads" classname="functional.spec.ts" time="0.207">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-doctor-login-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:126:5 › UI route /doctor_login loads ──────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      127 |   const response = await page.goto(`${baseUrl}/doctor_login`);
+      128 |   if (response.status() >= 400) {
+    > 129 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      130 |   }
+      131 |   expect(response.status()).toBeLessThan(400);
+      132 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:129:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-doctor-login-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-doctor-login-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-doctor-login-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /index loads" classname="functional.spec.ts" time="0.225">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-index-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:137:5 › UI route /index loads ─────────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      138 |   const response = await page.goto(`${baseUrl}/index`);
+      139 |   if (response.status() >= 400) {
+    > 140 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      141 |   }
+      142 |   expect(response.status()).toBeLessThan(400);
+      143 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:140:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-index-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-index-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-index-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /signup loads" classname="functional.spec.ts" time="0.214">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-signup-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:148:5 › UI route /signup loads ────────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      149 |   const response = await page.goto(`${baseUrl}/signup`);
+      150 |   if (response.status() >= 400) {
+    > 151 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      152 |   }
+      153 |   expect(response.status()).toBeLessThan(400);
+      154 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:151:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-signup-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-signup-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-signup-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /user_appointment loads" classname="functional.spec.ts" time="0.26">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-appointment-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:159:5 › UI route /user_appointment loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      160 |   const response = await page.goto(`${baseUrl}/user_appointment`);
+      161 |   if (response.status() >= 400) {
+    > 162 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      163 |   }
+      164 |   expect(response.status()).toBeLessThan(400);
+      165 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:162:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-user-appointment-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-appointment-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-user-appointment-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /user_login loads" classname="functional.spec.ts" time="0.228">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-user-login-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:170:5 › UI route /user_login loads ────────────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      171 |   const response = await page.goto(`${baseUrl}/user_login`);
+      172 |   if (response.status() >= 400) {
+    > 173 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      174 |   }
+      175 |   expect(response.status()).toBeLessThan(400);
+      176 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:173:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-user-login-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-user-login-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-user-login-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI route /view_appointment loads" classname="functional.spec.ts" time="0.207">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\video.webm]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\error-context.md]]
+
+[[ATTACHMENT|test-results\functional-UI-route-view-appointment-loads\trace.zip]]
+]]>
+</system-out>
+<error message="_test.test.get is not a function" type="TypeError">
+<![CDATA[  functional.spec.ts:181:5 › UI route /view_appointment loads ──────────────────────────────────────
+
+    TypeError: _test.test.get is not a function
+
+      182 |   const response = await page.goto(`${baseUrl}/view_appointment`);
+      183 |   if (response.status() >= 400) {
+    > 184 |     console.error(`FAILED: ${test.get('name')} - Status: ${response.status()} - URL: ${page.url()}`);
+          |                                   ^
+      185 |   }
+      186 |   expect(response.status()).toBeLessThan(400);
+      187 |   const content = await page.content();
+        at C:\migrations\workspace_restores\ee6154a1-a7a9-4ed8-aba8-54174dc93c0a\tests-20260701-104548-194874b9\.functional_tests\playwright\functional.spec.ts:184:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-loads\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-loads\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\functional-UI-route-view-appointment-loads\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\functional-UI-route-view-appointment-loads\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\functional-UI-route-view-appointment-loads\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
